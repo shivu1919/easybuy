@@ -1,0 +1,431 @@
+<html>
+
+<head>
+    <title>EasyBuy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<style>
+    body {
+        padding: 0;
+        margin: 0;
+    }
+
+    header {
+        background-color: black;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav {
+        background-color: black;
+        display: flex;
+        color: white;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    #searchbox {
+        height: 45px;
+        width: 350px;
+        font-size: 20px;
+        border-radius: 10px;
+        border: none;
+    }
+
+    #login-btn {
+        height: 45px;
+        background-color: white;
+        color: black;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    #category {
+        display: inline;
+        border-bottom: 3px solid blue;
+    }
+
+    #first {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .catg {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 150px;
+        width: 150px;
+        border: 1px solid red;
+        cursor: pointer;
+        border-radius: 50%;
+        transition: background-color 0.5s, color 0.5s, width 0.5s, height 0.5s, font-size 0.5s, border-radius 0.5s;
+    }
+
+    .catg:hover {
+        background-color: red;
+        color: white;
+        width: 200px;
+        height: 200px;
+        font-size: 20px;
+        border-radius: 20%;
+    }
+
+    #second {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around;
+        row-gap: 30px;
+    }
+
+
+    #second1 {
+        height: 200px;
+        width: 400px;
+        background-color: purple;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    #second2 {
+        height: 200px;
+        width: 400px;
+        background-color: red;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    #second3 {
+        height: 200px;
+        width: 400px;
+        background-color: olive;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: white;
+    }
+
+    #headphone:hover {
+        width: 150px;
+    }
+
+    #laptop:hover {
+        width: 200px;
+    }
+
+    #sofa:hover{
+        width: 230px;
+    }
+
+    .product{
+        display: flex;
+        row-gap: 5px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #third{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+
+    #fourth{
+        background-color: purple;
+        height: 120px;
+        border-radius: 60px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .fourth1{
+        display: flex;
+        align-items: center;
+        column-gap: 10px;
+    }
+
+    footer{
+        background-color: black;
+        color: white;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #download-btn{
+        height: 45px;
+        border: none;
+        background-color: white;
+        color: black;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <header>
+        <p>Tell your friends about EasyBuy & get 30% off your next order.</p>
+
+        <div>
+            <span>Track Order &nbsp;&nbsp;&nbsp; | </span>
+            <span>Help center &nbsp;&nbsp;&nbsp; | </span>
+
+            <select>
+                <option value="">English</option>
+                <option value="">Hindi</option>
+            </select>
+        </div>
+    </header>
+    <hr>
+
+    <nav>
+        <h1>EasyBuy</h1>
+        <input type="text" name="" id="searchbox" placeholder="search for your favourite product">
+        <button id="login-btn">Login</button>
+
+        <a href="Atomic-Habits-.pdf" download="shivam_resume.pdf">
+            <button id="download-btn">Download my resume</button>
+        </a>
+    </nav>
+
+    <center>
+        <img src="sale.jpg" alt="" width="100%">
+    </center>
+
+    <h1 id="category">Shop by category</h1>
+    <br>
+    <br>
+
+    <div id="first">
+        <div class="catg">
+            <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/5f2ee7f883cdb774.png?q=100" alt="">
+
+            <p>Mobile & Tablets</p>
+        </div>
+
+        <div class="catg">
+            <img src="https://media.voguebusiness.com/photos/679a5c0af2f8b669795620bb/2:3/w_2560%2Cc_limit/NEWSGAURD-VOGUEB-29125-STORY.jpg"
+                alt="" width="50">
+            <p>Fashion</p>
+        </div>
+
+        <div class="catg">
+            <img src="https://www.arkema.com/files/live/sites/shared_arkema/files/images/markets/Electronics%20electrical/electronics.jpg"
+                alt="" width="70">
+            <p>Electronics</p>
+        </div>
+
+        <div class="catg">
+            <img src="https://www.urbanwood.in/image/catalog/blogs/1260h-teak-wood-living-room-furniture-1051780.jpg"
+                alt="" width="60">
+            <p>Home & Furniture</p>
+        </div>
+
+        <div class="catg">
+            <img src="https://static.india.com/wp-content/uploads/2018/11/pjimage-17-9.jpg?impolicy=Medium_Resize&w=1200&h=800"
+                alt="" width="60">
+            <p>TV & appliances</p>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <div id="second">
+        <div id="second1">
+            <img src="headphone.png" alt="" width="120" id="headphone">
+
+            <div>
+                <h1>Latest Wireless Headphones</h1>
+                <h2>Price: &#8377; 1499</h2>
+            </div>
+        </div>
+
+        <div id="second2">
+            <img id="laptop" src="laptop.png" alt="" width="160">
+
+            <div>
+                <h1>Gaming & Coding laptops</h1>
+                <h2>Price: &#8377; 49999</h2>
+            </div>
+        </div>
+
+        <div id="second3">
+            <img id="sofa" src="sofa.png" alt="" width="200">
+
+            <div>
+                <h1>Best quality Furniture</h1>
+                <h2>Price: &#8377; 1999</h2>
+            </div>
+
+        </div>
+    </div>
+
+    <br><br><br><br>
+
+    <h1 style="border-bottom: 3px solid blue; display: inline;">Popular product</h1>
+
+    <br><br>
+
+    <div id="third">
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/computer/x/4/z/-original-imahfnt2tef4tugz.jpeg?q=70&crop=false" alt="" width="200">
+
+            <span style="text-align: center;"> <b>Acer Aspire 14 <br>with Backlit Keyboard</b> </span>
+            <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+            </span>
+            <span><b>&#8377; 42999</b></span>
+        </div>
+
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/mobile/8/w/5/-original-imah4jyfwr3bfjbg.jpeg?q=70&crop=false" alt="" width="110">
+
+            <span style="text-align: center;"> <b>Apple iPhone 16 <br>(Black, 128 GB)</b> </span>
+            <span style="color:green">
+                <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+            </span>
+            </span>
+            <span><b>&#8377; 51999</b></span>
+        </div>
+
+
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/office-study-chair/l/v/c/-original-imahazwftu6hukwz.jpeg?q=70&crop=false" alt="" width="130">
+
+            <span style="text-align: center;"> <b>High Back Ergonomic <br> Office Chair</b> </span>
+            <span style="color:green">
+                <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                
+            </span>
+            </span>
+            <span><b>&#8377; 4999</b></span>
+        </div>
+
+
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/smartwatch/i/i/m/-original-imahejynzckhfpjt.jpeg?q=70&crop=false" alt="" width="120">
+
+            <span style="text-align: center;"> <b>GOBOULT Smartwatch</b> </span>
+            <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+            </span>
+            <span><b>&#8377; 1099</b></span>
+        </div>
+
+
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/832/832/xif0q/shoe/a/t/h/11-402701-11-0-puma-black-pristine-original-imahfrauhxkxwupv.jpeg?q=70&crop=false" alt="" width="200">
+
+            <span style="text-align: center;"> <b>Army Trainer Sneakers</b> </span>
+            <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+            </span>
+            <span><b>&#8377; 7999</b></span>
+        </div>
+
+
+        <div class="product">
+            <img src="https://rukminim2.flixcart.com/image/416/416/xif0q/trouser/t/w/2/34-ssep25-csmsstr9722-campus-sutra-original-imahfrfthsjdeyge.jpeg?q=70&crop=false" alt="" width="100">
+
+            <span style="text-align: center;"> <b>Men Regular Fit Blue</b> </span>
+            <span style="color:green">
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star fa-solid"></i>
+                <i class="fa fa-star-half-full"></i>
+            </span>
+            <span><b>&#8377; 42999</b></span>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <div id="fourth">
+        <div class="fourth1">
+            <span>
+                <img src="delivery-truck.png" alt="" width="64">
+            </span>
+
+            <span>
+                <h4>Free Shipping <br>For all orders above &#8377; 399</h4>
+             
+            </span>
+        </div>
+
+        <div class="fourth1">
+            <span>
+                <img src="money-back.png" alt="" width="64">
+            </span>
+
+            <span>
+                <h4>30 days return <br>Exchange available for all products</h4>
+             
+            </span>
+        </div>
+
+        <div class="fourth1">
+            <span>
+                <img src="gift.png" alt="" width="64">
+            </span>
+
+            <span>
+                <h4>Special gifts <br>Contact us any time</h4>
+             
+            </span>
+        </div>
+
+        <div class="fourth1">
+            <span>
+                <img src="customer-support.png" alt="" width="64">
+            </span>
+
+            <span>
+                <h4>Support 24/7 <br>Contact us any time</h4>
+             
+            </span>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <h1>All right reserved &copy; Copyright EasyBuy</h1>
+    </footer>
+</body>
+
+</html>
